@@ -21,7 +21,7 @@ The guide is intended for both technical and nontechnical audiences, regardless 
 
 ## Access the Guide
 
-[Download the Complete Prompting Guide (PDF)]([./publications/LLM-Prompting-Guide.pdf](https://github.com/Dalla-AI/LLM-Prompt-Guide/blob/main/Prompting%20is%20All%20You%20Need.docx.pdf))
+[Read the Complete Prompting Guide (PDF)](https://github.com/Dalla-AI/LLM-Prompt-Guide/blob/main/Prompting%20is%20All%20You%20Need.pdf)
 
 ## Purpose
 
